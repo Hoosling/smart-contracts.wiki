@@ -97,6 +97,7 @@ struct Campaign {
 
 struct Contribution {
     address donor; // Wallet address of the donor
+    uint projectId; //Associates to an specific campaign
     uint amount; // Amount contributed by the donor
 }
 ```
